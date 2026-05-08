@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'CalSans';
+    src: url('../font/Cal_Sans/CalSans-Regular.ttf') format('truetype');
+}
+
+.khungdockinh {
+    width: 95vw !important;
+    padding: 30px;
+    border-radius: 10px;
+    background: #aeaeae4d;
+    backdrop-filter: blur(29px);
+    margin: 10px auto;
+}
+
+.gioi-thieu {
+    width: 100%;
+    height: 130vh;
+    background: url('/khotang/hinhanh/Đức\ Phật\ và\ tăng\ đoàn.png') no-repeat center / cover;
+}
+
+.noi-dung {
+    width: 100%;
+    background: black url('/khotang/hinhanh/commission-compl.webp');
+    padding: 10px 0;
+}
+
+.tai-ve {
+    border-radius: 50px;
+    text-decoration: none;
+    font-family: 'CalSans';
+    background: rgba(255, 255, 255, .2);
+    backdrop-filter: blur(-55px);
+    color: white;
+    padding: 15px 20px;
+    position: relative;
+    overflow: hidden;
+    display: inline-flex;
+    font-size: 16px;
+    justify-content: center;
+    width: 100%;
+}
+
+.tai-ve:hover {
+    background: rgb(0 159 255 / 44%);
+    box-shadow: 0px 1px 9px #009eff;
+}
+
+.anh-tai-ve {
+    width: 394px;
+    animation: xoay 5s linear infinite;
+    position: absolute;
+    top: -45px;
+    left: -50px;
+
+}
+
+.khong-gian-tai-xuong {
+    background: black;
+}
+
+
+
+.nut-tai-xuong {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+
+.sac-mang-quyen {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    background: black;
+    padding: 10px;
+}
+
+.chu-dai-tang-kinh {
+    font-family: 'CalSans', sans-serif;
+    font-size: 100px;
+    line-height: 100px;
+    color: white;
+}
+
+.chu-gioi-thieu {
+    flex: 1;
+    padding: 10px;
+}
+
+.anh-the-ton {
+    flex: 1;
+    background: url('/khotang/hinhanh/chandungducphattn.png') no-repeat center / contain;
+    height: 100%;
+}
+
+@keyframes xoay {
+    to {
+        transform: rotate(1turn);
+    }
+}
+
+/* mobile */
+@media (max-width: 46.25em) {
+    .chu-dai-tang-kinh {
+        text-align: center;
+    }
+
+    .sac-mang-quyen {
+        flex-direction: column;
+    }
+
+    .anh-the-ton {
+        width: 100%;
+    }
+
+    .khungdockinh {
+        padding: 8px;
+    }
+
+}
+
+/* tablet 740px - 1023px*/
+@media (min-width: 46.25em) and (max-width: 63.9375em) {
+    .chu-dai-tang-kinh {
+        text-align: center;
+    }
+}
+
+/* pc low 1024px - 1239px*/
+@media (min-width: 64em) and (max-width: 77.4375em) {
+    .chu-dai-tang-kinh {
+        text-align: center;
+    }
+
+    .sac-mang-quyen {
+        flex-direction: column;
+    }
+
+    .anh-the-ton {
+        width: 100%;
+    }
+}
