@@ -18,15 +18,9 @@
     margin: 10px auto;
 }
 
-.gioi-thieu {
-    width: 100%;
-    height: 130vh;
-    background: url('/khotang/hinhanh/Đức\ Phật\ và\ tăng\ đoàn.png') no-repeat center / cover;
-}
-
 .noi-dung {
     width: 100%;
-    background: black url('/khotang/hinhanh/commission-compl.webp');
+    background: black url('../hinhanh/commission-compl.webp');
     padding: 10px 0;
 }
 
@@ -97,7 +91,7 @@
 
 .anh-the-ton {
     flex: 1;
-    background: url('/khotang/hinhanh/chandungducphattn.png') no-repeat center / contain;
+    background: url('../hinhanh/chandungducphattn.png') no-repeat center / contain;
     height: 100%;
 }
 
